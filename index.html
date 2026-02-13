@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tân binh toàn năng  12.9 - Đà Lạt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="animated-bg">
+    <!-- 25 bong bóng -->
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<!-- MENU -->
+<header>
+    <div class="logo">Tân binh toàn năng 12.9</div>
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#trip">Dã ngoại</a>
+        <a href="#activities">Hoạt động</a>
+        <a href="#gallery">Album</a>
+        <a href="#contact">Liên hệ</a>
+    </nav>
+</header>
+
+<!-- BANNER -->
+<section id="home" class="banner">
+    <div class="overlay">
+        <h1>Chuyến Dã Ngoại Đà Lạt 2026</h1>
+        <p>Thanh xuân – Kỷ niệm – Tình bạn</p>
+        <a href="#trip" class="btn">Khám phá ngay</a>
+    </div>
+</section>
+
+<!-- GIỚI THIỆU -->
+<section id="trip" class="section">
+    <h2>Dã Ngoại Đà Lạt</h2>
+    <p> Tân binh toàn năng-12.9- Trường THPT Huỳnh Văn Nghệ <br>
+        Đà Lạt những ngày ấy không chỉ có sương mù và cái lạnh se sắt, mà còn ấm áp vô cùng bởi ngọn lửa tình bạn của tập thể 12.9. Chuyến đi ấy là cuốn nhật ký sống động, nơi chúng em cùng nhau ghi lại những thước phim rực rỡ nhất của tuổi thanh xuân, để rồi cùng mỉm cười khi nhận ra mình đã trưởng thành hơn sau mỗi bước chân đồng hành
+    </p>
+</section>
+
+<title>Hoạt Động Nổi Bật</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#e3f2fd,#fce4ec);
+    margin:0;
+    padding:0;
+    text-align:center;
+}
+
+h1{
+    margin-top:40px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:40px 0;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:250px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.detail-box{
+    display:none;
+    margin:40px auto;
+    width:70%;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.detail-box img{
+    width:100%;
+    max-width:400px;
+    border-radius:10px;
+    margin:15px 0;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Hoạt Động Nổi Bật</h1>
+
+<div class="container">
+
+    <div class="card" onclick="showDetail('team')">
+        🔥 <h3>Tham quan</h3>
+        <p>Cùng nhau tận hưởng những cảnh đẹp.</p>
+    </div>
+
+    <div class="card" onclick="showDetail('vannghe')">
+        🎤 <h3>Văn Nghệ</h3>
+        <p>Những tiết mục bùng nổ và đầy cảm xúc.</p>
+    </div>
+
+    <div class="card" onclick="showDetail('checkin')">
+        📸 <h3>Check-in</h3>
+        <p>Lưu giữ thanh xuân qua từng bức ảnh.</p>
+    </div>
+
+</div>
+
+<div id="detail-box" class="detail-box">
+    <h2 id="detail-title"></h2>
+    <img id="detail-img" src="">
+    <p id="detail-text"></p>
+</div>
+
+<script>
+function showDetail(type){
+    let title=document.getElementById("detail-title");
+    let text=document.getElementById("detail-text");
+    let img=document.getElementById("detail-img");
+    let box=document.getElementById("detail-box");
+
+    if(type==="team"){
+        title.innerHTML="🔥 Tham quan";
+        text.innerHTML="Tụi mình đã cùng nhau tham quan những cảnh đẹp, cùng nhau lưu giữ những khoảng khắc thanh xuân cùng nhau,  đứng chung 1 khung ảnh nhìn nhau và mỉm cười.";
+        img.src="15.jpg";
+    }
+
+    if(type==="vannghe"){
+        title.innerHTML="🎤 Văn Nghệ";
+        text.innerHTML="Những tiết mục ca hát, nhảy múa đầy cảm xúc mang lại không khí sôi động và đáng nhớ.Hay những giây phút lắng động những giọt nước mắt của sự hạnh phúc luyến tiếc tuổi thanh xuân";
+        img.src="17.jpg"
+
+        ;
+    }
+
+    if(type==="checkin"){
+        title.innerHTML="📸 Check-in";
+        text.innerHTML="Khoảnh khắc đẹp của tuổi thanh xuân được lưu giữ qua những bức ảnh kỷ niệm.";
+        img.src="16.jpg";
+    }
+
+    box.style.display="block";
+}
+</script>
+
+</body>
+</html>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+    <h2>Album Ảnh</h2>
+    <div class="gallery">
+        <img src="12.jpg">
+        <img src="13.jpg">
+        <img src="14.jpg">
+        <img src="11.jpg">
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <p>© 2026 Tân binh toàn năng 12.9 | THPT Huỳnh Văn Nghệ</p>
+</footer>
+    <style>
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* MENU */
+header {
+    position: fixed;
+    width: 100%;
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* BANNER */
+.banner {
+    height: 100vh;
+    background: url("11111.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    text-align: center;
+    background: rgba(0,0,0,0.5);
+    padding: 40px;
+    color: white;
+    border-radius: 10px;
+}
+
+.overlay h1 {
+    font-size: 45px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #ffd700;
+    color: black;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* SECTION */
+.section {
+    padding: 100px 50px;
+    text-align: center;
+}
+
+.dark {
+    background: #f4f4f4;
+}
+
+/* CARD */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #1e3c72;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+<div class="footer">
+            <div class="row">
+                <div class="block_3">
+                    <h3>Liên hệ</h3> 
+                    <p>Mọi chi tiết xin liên hệ nhóm Tân Binh Toàn Năng<br/>
+                    ĐC: 12.9, trường THPT Huỳnh Văn Nghệ.<br/>
+                Email: thpthvnbinhduong@gmail.com</p>
+                </div>
+                <div class="block_3">
+                    <h3>Bản quyền</h3> 
+                    <p>Bản quyền thuộc về nhóm Tân Binh Toàn Năng<br/>
+                    Phường Tân Uyên - Thành Phố Hồ Chí Minh.</p>
+                </div>
+                <div class="block_3">
+                    <h3> Chia sẻ</h3> 
+                    <p>Nếu thấy hay hãy chia sẻ trên các nền tảng mạng xã hội<br/>
+                    Đà Lạt thật tuyệt vời.</p>
+                </div>
+                <div class="block_3">
+                    <h3> Thông tin</h3> 
+                    <p>Tân binh toàn năng<br>
+                        Võ Ngọc Thanh Hà-11<br>
+                        Lê Thị Thu Uyên-41<br>
+                    Lớp 12.9</p>
+                </div>
+                <div class="block_3">
+            </div>
+           <style>
+    
+.footer {
+    background: #111;
+    padding: 50px 0;
+}
+
+.footer .row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer .block_3 {
+    background: #222;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    transition: 0.4s ease;
+}
+
+/* HIỆU ỨNG CHUNG */
+.footer .block_3:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.footer .block_3:hover h3,
+.footer .block_3:hover p {
+    color: white;
+}
+
+.footer h3 {
+    margin-bottom: 15px;
+}
+
+/* MỖI KHỐI 1 MÀU RIÊNG */
+.footer .block_3:nth-child(1):hover {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+}
+
+.footer .block_3:nth-child(2):hover {
+    background: linear-gradient(135deg, #24c6dc, #514a9d);
+}
+
+.footer .block_3:nth-child(3):hover {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.footer .block_3:nth-child(4):hover {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+</style>
+
+
+<style>
+<div class="animated-bg">
+    <div class="waves"></div>
+</div>
+
+<style>
+<div class="animated-bg"></div>
+
+<style>
+body{
+    margin:0;
+    overflow:hidden;
+    font-family:sans-serif;
+    animation: gradientShift 15s ease infinite;
+    background: linear-gradient(-45deg, #f5f7fa, #e0f7ff, #ffe6f7, #e6fff5);
+    background-size: 400% 400%;
+}
+
+@keyframes gradientShift{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.animated-bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-1;
+    overflow:hidden;
+}
+
+.bubble{
+    position:absolute;
+    border-radius:50%;
+    backdrop-filter: blur(12px);
+    box-shadow:
+        inset 0 0 20px rgba(255,255,255,0.6),
+        0 0 30px rgba(255,255,255,0.3);
+    animation: float linear forwards;
+}
+
+.bubble::before{
+    content:"";
+    position:absolute;
+    width:30%;
+    height:30%;
+    top:20%;
+    left:20%;
+    border-radius:50%;
+    background: rgba(255,255,255,0.9);
+    filter:blur(4px);
+}
+
+@keyframes float{
+    0%{transform: translateY(0) scale(0.8);opacity:0.7;}
+    100%{transform: translateY(-120vh) scale(1.2);opacity:0;}
+}
+
+.star{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{opacity:0.2;}
+    to{opacity:1;}
+}
+</style>
+
+<script>
+const bg = document.querySelector(".animated-bg");
+
+function createBubble(){
+    const bubble = document.createElement("div");
+    bubble.classList.add("bubble");
+
+    const size = Math.random()*120+40;
+    bubble.style.width = size+"px";
+    bubble.style.height = size+"px";
+    bubble.style.left = Math.random()*window.innerWidth+"px";
+    bubble.style.bottom = "-150px";
+
+    const duration = Math.random()*10+15;
+    bubble.style.animationDuration = duration+"s";
+
+    const colors = [
+        "255, 99, 132",
+        "54, 162, 235",
+        "255, 206, 86",
+        "75, 192, 192",
+        "153, 102, 255",
+        "255, 159, 64",
+        "0, 255, 200",
+        "255, 0, 150"
+    ];
+
+    const randomColor = colors[Math.floor(Math.random()*colors.length)];
+
+    bubble.style.background = `radial-gradient(circle at 30% 30%, 
+        rgba(255,255,255,0.8), 
+        rgba(${randomColor},0.4))`;
+
+    bg.appendChild(bubble);
+    setTimeout(()=>bubble.remove(), duration*1000);
+}
+
+setInterval(createBubble, 700);
+
+/* Sao */
+for(let i=0;i<60;i++){
+    const star=document.createElement("div");
+    star.classList.add("star");
+    star.style.top=Math.random()*window.innerHeight+"px";
+    star.style.left=Math.random()*window.innerWidth+"px";
+    bg.appendChild(star);
+}
+</script>
+</style>
+</body>
+</html>
